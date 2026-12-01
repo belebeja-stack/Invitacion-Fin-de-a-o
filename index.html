@@ -64,7 +64,6 @@
 
   <main class="flex-1 w-full max-w-lg mx-auto px-5 pt-20 pb-28 space-y-6">
 
-    <!-- Portada -->
     <section id="sec-invitacion" class="scroll-mt-24 relative overflow-hidden rounded-xl bg-surface-container-low p-5 shadow-sm text-center">
       <div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-surface-container-high text-primary mb-3">
         <span class="material-symbols-outlined text-[16px]">celebration</span>
@@ -84,7 +83,6 @@
       </p>
     </section>
 
-    <!-- Cuenta regresiva en 2 etapas -->
     <section id="sec-temporizador" class="scroll-mt-24 rounded-xl bg-surface-container-lowest p-5 shadow-md border border-outline-variant/40 text-center">
       <div class="flex items-center justify-center gap-1.5 text-primary mb-2">
         <span class="material-symbols-outlined text-[18px]">hourglass_top</span>
@@ -111,12 +109,8 @@
       <p id="countdown-status" class="text-[13px] text-on-surface-variant">
         Primero llegamos al 15 de diciembre y después arranca la recta final al 19 ✨
       </p>
-      <button type="button" id="btn-test-fireworks" class="mt-3 px-3 py-1 rounded-full bg-surface-container-high text-primary text-[11px] font-semibold">
-        Probar fuegos artificiales 🎆
-      </button>
     </section>
 
-    <!-- Detalles del evento -->
     <section id="sec-programa" class="scroll-mt-24 rounded-xl bg-surface-container-lowest p-6 shadow-md relative overflow-hidden">
       <div class="absolute top-0 left-0 right-0 h-1.5 bg-gradient-to-r from-secondary-container via-primary-container to-secondary-fixed"></div>
       <div class="flex items-center justify-between pb-4 mb-4 border-b border-surface-variant">
@@ -162,7 +156,6 @@
       </div>
     </section>
 
-    <!-- Qué tendremos -->
     <section id="sec-que-tenemos" class="scroll-mt-24 rounded-xl bg-surface-container-low p-5 shadow-sm space-y-4">
       <div class="flex items-center justify-between">
         <div class="flex items-center gap-2">
@@ -186,15 +179,22 @@
           <h4 class="text-[14px] text-on-surface font-semibold">Barra &amp; Picada</h4>
           <p class="text-[13px] text-on-surface-variant">Licuados frutales, aperitivos y picada.</p>
         </div>
-        <div class="col-span-2 p-3 rounded-lg bg-surface-container-lowest flex flex-col gap-1.5 shadow-xs">
+        <div class="p-3 rounded-lg bg-surface-container-lowest flex flex-col gap-1.5 shadow-xs">
           <div class="w-8 h-8 rounded-full bg-surface-container flex items-center justify-center text-tertiary">
             <span class="material-symbols-outlined text-[18px]">photo_camera</span>
           </div>
           <h4 class="text-[14px] text-on-surface font-semibold">Muro para fotos</h4>
           <p class="text-[13px] text-on-surface-variant">Decoraciones especiales en la pared para sacarse las mejores fotos.</p>
         </div>
+        <div class="p-3 rounded-lg bg-surface-container-lowest flex flex-col gap-1.5 shadow-xs">
+          <div class="w-8 h-8 rounded-full bg-surface-container flex items-center justify-center text-primary">
+            <span class="material-symbols-outlined text-[18px]">videocam</span>
+          </div>
+          <h4 class="text-[14px] text-on-surface font-semibold">¡Muchos TikToks!</h4>
+          <p class="text-[13px] text-on-surface-variant">Vamos a hacer muchos TikToks y va a estar muy divertido.</p>
+        </div>
       </div>
-    </section><!-- Regla de oro -->
+    </section>
     <section class="rounded-xl bg-surface-container-low p-5 shadow-sm border border-outline-variant/30 flex flex-col items-center text-center">
       <div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-secondary-container/40 text-secondary mb-3">
         <span class="material-symbols-outlined text-[16px]">celebration</span>
@@ -206,7 +206,6 @@
       </p>
     </section>
 
-    <!-- Confirmar asistencia -->
     <section class="rounded-xl bg-gradient-to-br from-surface-container-lowest to-surface-container p-6 shadow-md text-center flex flex-col items-center">
       <div class="w-12 h-12 rounded-full bg-primary-container/30 flex items-center justify-center text-primary mb-3">
         <span class="material-symbols-outlined text-[24px]">mark_email_read</span>
@@ -221,7 +220,6 @@
       </a>
     </section>
 
-    <!-- Pie -->
     <footer class="p-4 rounded-xl bg-surface-container text-center space-y-1">
       <div class="flex items-center justify-center gap-1.5 text-secondary">
         <span class="material-symbols-outlined text-[16px]">info</span>
@@ -235,7 +233,6 @@
 
   </main>
 
-  <!-- Fuegos artificiales -->
   <div id="fireworks-overlay" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/80 backdrop-blur-sm">
     <canvas id="fireworks-canvas" class="absolute inset-0 w-full h-full pointer-events-none"></canvas>
     <div class="relative z-10 text-center px-6">
@@ -248,7 +245,6 @@
     </div>
   </div>
 
-  <!-- Menú inferior -->
   <nav id="bottom-nav" class="fixed bottom-0 w-full z-40 bg-surface/95 backdrop-blur-xl shadow-lg">
     <div class="flex justify-around items-center h-16 max-w-lg mx-auto px-4">
       <a class="nav-item flex flex-col items-center justify-center text-primary font-semibold" data-target="top" href="#top">
@@ -412,7 +408,6 @@
       }
 
       window.addEventListener("resize", resizeCanvas);
-      document.getElementById("btn-test-fireworks").addEventListener("click", launchFireworks);
       document.getElementById("btn-close-fireworks").addEventListener("click", stopFireworks);
 
       updateCountdown();
