@@ -195,6 +195,66 @@
         </div>
       </div>
     </section>
+
+    <section id="sec-que-traer" class="scroll-mt-24 rounded-xl bg-surface-container-lowest p-5 shadow-md border border-outline-variant/40 space-y-4">
+      <div class="flex items-center justify-between">
+        <div class="flex items-center gap-2">
+          <span class="material-symbols-outlined text-primary text-[20px]">backpack</span>
+          <h3 class="font-headline text-[20px] font-semibold text-on-surface">¿Qué Traer?</h3>
+        </div>
+        <span class="px-2.5 py-0.5 rounded-full bg-primary-fixed text-primary text-[11px] font-semibold">Infaltables</span>
+      </div>
+
+      <div class="p-3.5 rounded-lg bg-surface-container-low border border-outline-variant/30 flex items-start gap-3">
+        <div class="w-9 h-9 rounded-full bg-primary/10 flex items-center justify-center text-primary shrink-0 mt-0.5">
+          <span class="material-symbols-outlined text-[19px]">smartphone</span>
+        </div>
+        <div>
+          <h4 class="text-[14px] text-on-surface font-semibold">Teléfono</h4>
+          <p class="text-[13px] text-on-surface-variant leading-snug mt-0.5">
+            Traigan su teléfono, se les pedirá dejarlos guardados al momento de entrar.
+          </p>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-2 gap-2.5">
+        <div class="p-3 rounded-lg bg-surface-container-low flex items-center gap-2.5">
+          <div class="w-8 h-8 rounded-full bg-surface-container-lowest flex items-center justify-center text-secondary shrink-0">
+            <span class="material-symbols-outlined text-[18px]">local_drink</span>
+          </div>
+          <span class="text-[13px] text-on-surface font-semibold leading-tight">Vaso de egresados</span>
+        </div>
+
+        <div class="p-3 rounded-lg bg-surface-container-low flex items-center gap-2.5">
+          <div class="w-8 h-8 rounded-full bg-surface-container-lowest flex items-center justify-center text-primary shrink-0">
+            <span class="material-symbols-outlined text-[18px]">edit</span>
+          </div>
+          <span class="text-[13px] text-on-surface font-semibold leading-tight">Fibrones</span>
+        </div>
+
+        <div class="p-3 rounded-lg bg-surface-container-low flex items-center gap-2.5">
+          <div class="w-8 h-8 rounded-full bg-surface-container-lowest flex items-center justify-center text-tertiary shrink-0">
+            <span class="material-symbols-outlined text-[18px]">eyeglasses</span>
+          </div>
+          <span class="text-[13px] text-on-surface font-semibold leading-tight">Lentes de sol</span>
+        </div>
+
+        <div class="p-3 rounded-lg bg-surface-container-low flex items-center gap-2.5">
+          <div class="w-8 h-8 rounded-full bg-surface-container-lowest flex items-center justify-center text-secondary shrink-0">
+            <span class="material-symbols-outlined text-[18px]">visibility_off</span>
+          </div>
+          <span class="text-[13px] text-on-surface font-semibold leading-tight">Algo para taparse los ojos</span>
+        </div>
+
+        <div class="col-span-2 p-3 rounded-lg bg-surface-container-low flex items-center gap-2.5">
+          <div class="w-8 h-8 rounded-full bg-surface-container-lowest flex items-center justify-center text-primary shrink-0">
+            <span class="material-symbols-outlined text-[18px]">checkroom</span>
+          </div>
+          <span class="text-[13px] text-on-surface font-semibold leading-tight">Remera de la promo</span>
+        </div>
+      </div>
+    </section>
+
     <section class="rounded-xl bg-surface-container-low p-5 shadow-sm border border-outline-variant/30 flex flex-col items-center text-center">
       <div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-secondary-container/40 text-secondary mb-3">
         <span class="material-symbols-outlined text-[16px]">celebration</span>
@@ -202,7 +262,7 @@
       </div>
       <h3 class="font-headline text-[20px] font-semibold text-primary mb-2">¡Regla de Oro! 😂🎉</h3>
       <p class="text-[15px] text-on-surface font-medium max-w-sm leading-snug">
-        Venir solo los/as que le pongan ganas a la noche y el que no baila no entra 🤣🤣💃🕺
+        Venir solo los/as que le pongan ganas a la noche y el que no baila y no hace tiktoks se retira 🤣🤣💃🕺
       </p>
     </section>
 
@@ -259,9 +319,9 @@
         <span class="material-symbols-outlined text-[24px]">celebration</span>
         <span class="text-[11px] mt-0.5">Qué tenemos</span>
       </a>
-      <a class="nav-item flex flex-col items-center justify-center text-on-surface-variant" data-target="sec-temporizador" href="#sec-temporizador">
-        <span class="material-symbols-outlined text-[24px]">hourglass_top</span>
-        <span class="text-[11px] mt-0.5">Graduados</span>
+      <a class="nav-item flex flex-col items-center justify-center text-on-surface-variant" data-target="sec-que-traer" href="#sec-que-traer">
+        <span class="material-symbols-outlined text-[24px]">backpack</span>
+        <span class="text-[11px] mt-0.5">Qué traer</span>
       </a>
     </div>
   </nav>
@@ -288,8 +348,7 @@
             const targetEl = document.getElementById(targetId);
             if (targetEl) {
               targetEl.scrollIntoView({ behavior: "smooth", block: "start" });
-            }
-          }
+            }}
         });
       });
 
@@ -360,7 +419,8 @@
             alpha: 1,
             color: colors[Math.floor(Math.random() * colors.length)],
             size: 2 + Math.random() * 2.5
-          });
+          }
+          );
         }
       }
 
